@@ -2,7 +2,6 @@
 
 A mindustry mod
 Adds many biomes into mindustry
-  Unfinished
 
 # --RULES--
 
