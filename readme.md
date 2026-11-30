@@ -1,4 +1,4 @@
-# --BIOMES++--
+# --BIOMES--
 
 A mindustry mod
 Adds many biomes into mindustry
