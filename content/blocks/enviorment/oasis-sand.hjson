@@ -1,0 +1,8 @@
+type: Floor
+name: Oasis Sand
+variants 4
+speedMultiplier: 0.6
+decoration: Cacti
+attributes: {
+    water: 0.8
+}
