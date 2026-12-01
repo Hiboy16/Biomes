@@ -1,6 +1,6 @@
 type: Prop
 name: Cacti
-variants: 0
+variants: 2
 breakable: true
 alwaysReplace: true
 solid: false
