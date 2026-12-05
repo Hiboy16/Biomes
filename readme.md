@@ -150,6 +150,28 @@ and finally
 ```bash
 git push
 ```
+if you are somehow in a phone:
+Iphone: Sorry man idk
+Android:
+download termux
+```
+pkg install git
+```
+after that,
+now to get it on github:
+(make sure you made changes)
+commit:
+```bash
+git status
+ ```
+after that
+```bash
+git commit -m "Commit message"
+```
+and finally
+```bash
+git push
+```
 # --Features-- 
 
 
