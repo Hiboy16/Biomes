@@ -1,5 +1,5 @@
 type: Floor
-name: Oasis-Sand
+name: oasis-sand
 variants: 4
 speedMultiplier: 0.6
 decoration: cacti
