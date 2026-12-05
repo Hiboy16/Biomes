@@ -151,8 +151,8 @@ and finally
 git push
 ```
 # if you are somehow in a phone:
-#Iphone: Sorry man idk
-#Android:
+# Iphone: Sorry man idk
+# Android:
 download termux
 ```
 pkg install git
