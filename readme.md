@@ -71,11 +71,11 @@ It is easiest to install Git on Linux with your distribution's package manager.
 Debian/Ubuntu
 For the latest stable version for your release of Debian/Ubuntu
 
-# apt-get install git
+```apt-get install git```
 For Ubuntu, this PPA provides the latest stable upstream Git version
 
-# add-apt-repository ppa:git-core/ppa
-# apt update; apt install git
+```add-apt-repository ppa:git-core/ppa```
+```apt update; apt install git```
 Fedora
 ```
 yum install git (up to Fedora 21)
