@@ -1,0 +1,8 @@
+{
+	"name": "wet-sand",
+	"type": "item",
+	"description": "Wet sand that can be refined as clay",
+	"details": "Sand that is wet",
+	"hardness": 0,
+	"flammability": -0.9
+}

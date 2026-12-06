@@ -1,0 +1,11 @@
+{
+	"name": "Wet-Sand",
+	"type": "item",
+	"description": "Sand that is wet and can be used for clay",
+	"details": "No lore :(",
+	"alwaysUnlocked": false,
+	"hiddenOnPlanets": ["erekir"],
+	"explosiveness": 0.0,
+	"hardness": 2,
+	"lowPriority": true,
+	"color": "b

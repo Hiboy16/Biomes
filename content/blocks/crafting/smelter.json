@@ -1,0 +1,47 @@
+{
+	"type": "GenericCrafter",
+	"category": "crafting",
+	"name": "smelter",
+	"description": "Smelts Wet Sand (wet-sand.json) into clay (clay.json).",
+	"size": 2,
+	"hasItems": true,
+	"hasLiquids": true,
+	"consumes": {
+		"items": {
+			"items": [
+				"wet-sand/2"
+			]
+		},
+		"liquid": "slag/0.4",
+		"power": 1.0
+	}
+	"outputItem": "clay/2",
+	"outputLiquid": "water/0.01",
+	"requirements": [
+		"copper/180",
+		"lead/50",
+		"silicon/60"
+	],
+	"research": {
+		"parent": "silicon-smelter",
+		"requirements": [
+			"copper/800",
+			"lead/100",
+			"silicon/180"
+		],
+		"objectives": [
+		{
+			"type": "produce",
+			"content": "silicon"
+		},
+		{
+			"type": "produce",
+			"content": "metaglass"
+		},
+		{
+			"type": "SectorComplete",
+			"preset": "ruinousShores"
+		}
+		]
+	}
+}

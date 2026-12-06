@@ -1,0 +1,9 @@
+{
+	"name": "clay",
+	"description": "clay that can be used for buildings",
+	"type": "item",
+	"details": "Clay, No explaination. You thought there is a crazy secret? well nope you just discovered this.",
+	"research": {
+		"parent": "silicon"
+	}
+}
