@@ -3,6 +3,7 @@ name: oasis-sand
 variants: 4
 speedMultiplier: 0.6
 decoration: cacti
+itemDrop: wet-sand
 attributes: {
     water: 0.8
 }
