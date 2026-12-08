@@ -1,0 +1,41 @@
+{
+  "name": "Agrosivo",
+  "description": "Shoots bullets at enemies",
+  "type": "ItemTurret",
+  "health": 500,
+  "size": 2,
+  "range": 360,
+  "reload": 0.8,
+  "rotateSpeed": 6,
+  "requirements": [
+    "silicon/90",
+    "graphite/80",
+    "clay/180"
+  ],
+  "research": "ripple",
+  "targetGround": true,
+  "targetAir": true,
+  "category": "turret",
+  "ammoTypes": {
+    "clay": {
+      "type": "BasicBulletType",
+      "speed": 9,
+      "damage": 500,
+      "width": 5,
+      "height": 5,
+      "lifetime": 90,
+      "fragBullets": 12,
+      "fragRandomSpread": 0.8,
+      "fragVelocityMin": 9,
+      "fragVelocityMax": 12,
+      "fragBullet": {
+        "type": "BasicBulletType",
+        "speed": 8,
+        "damage": 60,
+        "width": 5,
+        "height": 5,
+        "lifetime": 90,
+      }
+    }
+  }
+}
