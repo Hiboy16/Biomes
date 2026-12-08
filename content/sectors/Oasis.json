@@ -1,0 +1,24 @@
+{
+	"localizedName": "Oasis",
+	"description": "An oasis with a new resource, Wet sand.",
+	"planet": "serpulo",
+	"difficulty": 7,
+	"sector": 102,
+	"captureWave": 20,
+	"alwaysUnlocked": false,
+	"addStartingItems": true,
+	"allowLaunchLoadout": true,
+	"research": {
+		"parent": "saltFlats",
+		"objectives": [
+		      {
+			"type": "SectorComplete",
+			"preset": "saltFlats"
+		      },
+		      {
+			"type": "SectorComplete",
+			"preset": "stainedMountains"
+		      }
+		]
+	}
+}
